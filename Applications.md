@@ -1,0 +1,23 @@
+- Wiz.Editor.md 是一个基于 Editor.md 构建的为知笔记 Markdown 插件。
+
+    https://github.com/akof1314/Wiz.Editor.md
+
+- 基于开源项目Editor.md实现的Node-webkit 应用. 
+
+    http://git.oschina.net/llxwj/editor.md.app
+
+- iNote是基于Golang开发（Beego框架）的一款开源，免费，简洁的单页博客。
+
+    https://github.com/igordonshaw/inote
+
+- Compoze 是一种乐谱编写语言, 通过文本符号在线编写出可播放的五线谱和吉他谱。
+
+    http://compoze.coding.io/
+
+- 一个免费的在线Markdown文档编辑服务
+
+    http://md.mlongbo.com/
+
+- 禅道Markdown编辑器插件
+
+    http://www.zentao.net/extension-viewExt-72.html
