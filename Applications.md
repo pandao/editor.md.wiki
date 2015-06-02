@@ -1,3 +1,6 @@
+- Golang 中国 是一个国内较活跃的 Go 语言社区网站
+    http://www.golangtc.com/
+
 - Wiz.Editor.md 是一个基于 Editor.md 构建的为知笔记 Markdown 插件。
 
     https://github.com/akof1314/Wiz.Editor.md
