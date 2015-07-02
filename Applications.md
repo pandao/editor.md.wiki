@@ -2,6 +2,10 @@
 
     http://www.golangtc.com/
 
+- JFinal 社区，一款使用 JFinal 框架开发的开源 Java 社区程序
+
+    http://jfbbs.tomoya.cn/
+
 - Wiz.Editor.md 是一个基于 Editor.md 构建的为知笔记 Markdown 插件。
 
     https://github.com/akof1314/Wiz.Editor.md
