@@ -4,8 +4,6 @@ The demand for chocolate confectionery products has witnessed a positive growth 
 
 [North American Chocolate Confectionery Market](https://www.marketresearchfuture.com/reports/north-american-chocolate-confectionery-market-1529) size was valued at USD 57.4 billion by 2032 Compound annual growth rate (CAGR) of 4.3% from 2024 to 2032.
 
-Read More @ https://www.marketresearchfuture.com/reports/north-american-chocolate-confectionery-market-1529
-
 The market in the North American region is developing at a stable pace due to the changes in the preferences of the users in the market. The market for chocolate confectionery is limited to a certain extent because of the availability of diverse options in terms of sweets. The increase in the number of diabetic cases and other illnesses which require a sugar-free diet is expected to hinder the development of the chocolate confectionery market in the forecast period.
 
 Competitive Landscape:
